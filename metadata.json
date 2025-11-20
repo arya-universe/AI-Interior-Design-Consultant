@@ -1,0 +1,8 @@
+{
+  "name": "InteriorAI Consultant",
+  "description": "An interactive room makeover app using Gemini to reimagine spaces and provide shopping advice.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
